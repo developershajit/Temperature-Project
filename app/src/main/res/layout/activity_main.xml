@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@drawable/image"
+    >
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        >
+
+        <ImageView
+            android:id="@+id/tem"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/tem"
+            android:scaleType="fitXY"
+            android:layout_marginHorizontal="8dp"
+
+            />
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginHorizontal="15dp"
+            android:layout_marginTop="10dp"
+            android:elevation="@dimen/cardview_default_elevation"
+
+            >
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="Celsius °C ↓"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:gravity="center"
+                />
+
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginHorizontal="70dp"
+            android:elevation="@dimen/cardview_default_elevation"
+            android:background="@drawable/background"
+            >
+
+
+            <EditText
+                android:id="@+id/edCelsius"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:hint="Celsius Number"
+                android:textColorHint="#FFEB3B"
+                android:inputType="numberDecimal"
+                android:gravity="center"
+                android:background="@android:color/transparent"
+                android:layout_centerHorizontal="true"
+                android:textColor="#FFEB3B"
+                android:textStyle="bold"
+                android:textSize="25sp"
+                />
+
+
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:layout_marginHorizontal="15dp"
+            android:layout_marginTop="10dp"
+            android:elevation="@dimen/cardview_default_elevation"
+
+            >
+
+            <TextView
+                android:id="@+id/tvfahren"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text=""
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#FFEB3B"
+                android:gravity="center"
+                />
+
+        </RelativeLayout>
+
+
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/buttonFahern"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:layout_marginTop="10dp"
+                android:elevation="@dimen/cardview_default_elevation"
+                android:background="@drawable/background"
+                android:layout_marginHorizontal="16dp"
+                android:text="Celsius °C to Fahrenheit °F"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#07F311"
+
+                />
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginHorizontal="15dp"
+            android:layout_marginTop="20dp"
+            android:elevation="@dimen/cardview_default_elevation"
+
+            >
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="Fahrenheit °F ↓"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:gravity="center"
+                />
+
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginHorizontal="70dp"
+            android:elevation="@dimen/cardview_default_elevation"
+            android:background="@drawable/background"
+            >
+
+
+            <EditText
+                android:id="@+id/edFahrenheit"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:hint="Fahrenheit Number"
+                android:textColorHint="#FFEB3B"
+                android:inputType="numberDecimal"
+                android:gravity="center"
+                android:background="@android:color/transparent"
+                android:layout_centerHorizontal="true"
+                android:textColor="#FFEB3B"
+                android:textStyle="bold"
+                android:textSize="25sp"
+                />
+
+
+        </RelativeLayout>
+
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:layout_marginHorizontal="15dp"
+            android:layout_marginTop="10dp"
+            android:elevation="@dimen/cardview_default_elevation"
+
+            >
+
+            <TextView
+                android:id="@+id/tvCel"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text=""
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#FFEB3B"
+                android:gravity="center"
+                />
+
+        </RelativeLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/buttoncel"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginTop="10dp"
+            android:elevation="@dimen/cardview_default_elevation"
+            android:background="@drawable/background2"
+            android:layout_marginHorizontal="16dp"
+            android:text="Fahrenheit °F to Celsius °C"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#0EEF17"
+            android:layout_marginBottom="80dp"
+            />
+
+
+
+
+
+
+    </LinearLayout>
+
+
+</ScrollView>
